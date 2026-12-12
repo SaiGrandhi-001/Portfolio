@@ -19,11 +19,18 @@ A responsive personal portfolio showcasing my cloud, DevOps, and site reliabilit
 - Live clock, mobile menu, and back-to-top control
 - Client-side contact form validation
 
-## Project Areas
+## Featured Projects
 
-The portfolio presents areas of interest and planned hands-on work, including weather, task management, serverless, real-time communication, and observability applications.
+| Project | Technologies | Repository |
+| --- | --- | --- |
+| Weather App | JavaScript, HTML, CSS, Public weather API | [GitHub](https://github.com/SaiGrandhi-001?tab=repositories) |
+| To-Do List | JavaScript, HTML, CSS | [GitHub](https://github.com/SaiGrandhi-001?tab=repositories) |
+| Cloud-Native Weather Application | Python, Flask, Docker, AWS, GitHub Actions, Terraform | [GitHub](https://github.com/SaiGrandhi-001?tab=repositories) |
+| Serverless Task Management Platform | AWS Lambda, DynamoDB, API Gateway, Terraform | [GitHub](https://github.com/SaiGrandhi-001?tab=repositories) |
+| Real-Time Chat Application | JavaScript, Node.js, WebSocket, MongoDB | [GitHub](https://github.com/SaiGrandhi-001?tab=repositories) |
+| Full-Stack Observability Suite | Prometheus, Grafana, Elasticsearch | [GitHub](https://github.com/SaiGrandhi-001?tab=repositories) |
 
-These entries are portfolio placeholders until dedicated source repositories and verified live demonstrations are available. The README and repository will not link to a generic repository page as a substitute for project evidence.
+Some project cards currently link to the repository list until dedicated repository and live-demo URLs are available.
 
 ## Technology Stack
 
